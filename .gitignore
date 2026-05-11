@@ -1,0 +1,21 @@
+# Maven build output
+target/
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# 환경 설정 (DB 비밀번호 등은 별도 관리)
+src/main/resources/application-local.properties
