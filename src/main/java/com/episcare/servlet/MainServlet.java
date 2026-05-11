@@ -62,6 +62,11 @@ public class MainServlet extends HttpServlet {
                 }
             }
 
+            if ("check".equals(view)) {
+                List<HealthRecord> records = healthDao.findByUserId(user.getId(), 10);
+                req.setAttribute("healthRecords", records);
+            }
+
             if ("med".equals(view)) {
                 // 복약 관리: 등록된 전체 목록
                 List<Medication> allMeds = medDao.getAllActiveMeds(user.getId());
